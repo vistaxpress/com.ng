@@ -232,9 +232,10 @@ const Footer = () => {
                 placeholder="Your email address"
                 aria-invalid={!!error}
                 aria-describedby={error ? 'subscribe-error' : undefined}
-                className={`flex-1 bg-transparent border-b py-2 px-2 text-sm focus:outline-none ${error ? 'border-red-500' : 'border-gray-300'}`}
+                className={`flex-1 bg-transparent border-b py-2 px-2 text-base focus:outline-none ${error ? 'border-red-500' : 'border-gray-300'}`}
+                style={{ fontSize: 16 }}
               />
-              <button disabled={submitting} className="bg-white/20 border border-gray-300 rounded-full px-4 py-2 text-sm shadow-sm hover:cursor-pointer">
+              <button type="submit" disabled={submitting} aria-disabled={submitting} className="bg-white/20 border border-gray-300 rounded-full px-4 py-2 text-base shadow-sm hover:cursor-pointer">
                 {submitting ? 'Submitting' : 'Subscribe'}
               </button>
             </form>
